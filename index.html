@@ -3,11 +3,136 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>iiyuki/ポートフォリオ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>iiyuki | ポートフォリオ</title>
+    <!-- TODO: 検索結果やSNSに表示される説明文 -->
+    <meta name="description" content="iiyukiのポートフォリオサイトです。">
+    <meta property="og:title" content="iiyuki | ポートフォリオ">
+    <meta property="og:description" content="iiyukiのポートフォリオサイトです。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://iiyuki889.github.io/">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b6b50'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='white'%3Ei%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Hello, every one</h1>
+    <a class="skip-link" href="#main">本文へ移動</a>
+
+    <div class="layout">
+        <header class="profile">
+            <h1>iiyuki</h1>
+            <!-- TODO: 肩書き -->
+            <p class="role">学生エンジニア</p>
+            <nav aria-label="ページ内メニュー">
+                <ul>
+                    <li><a href="#about">自己紹介</a></li>
+                    <li><a href="#works">制作物</a></li>
+                    <li><a href="#skills">スキル</a></li>
+                    <li><a href="#career">経歴</a></li>
+                    <li><a href="#contact">連絡先</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <section id="about">
+                <h2>自己紹介</h2>
+                <!-- TODO: 自己紹介文 -->
+                <p class="lead">興味があるものをゆっくり作ります。</p>
+                <p>続けて、得意な分野、最近取り組んでいること、これからやりたいことなどを2〜3文で書きます。</p>
+            </section>
+
+            <section id="works">
+                <h2>制作物</h2>
+
+                <!-- 制作物1件分。増やすときは <article> から </article> までをコピー -->
+                <article class="work">
+                    <!-- TODO: 画像を使うときは次の行を下の形に置き換える
+                         <img class="thumb" src="images/work1.png" alt="画面の説明" width="640" height="400"> -->
+                    <div class="thumb" aria-hidden="true">画像 1</div>
+                    <div>
+                        <h3>作品名 1</h3>
+                        <p>何のために作ったのか、どんなことができるのかを書きます。</p>
+                        <p>工夫した点や、担当した範囲も書いておくと伝わりやすくなります。</p>
+                        <ul class="tags" aria-label="使用技術">
+                            <li>技術名</li>
+                            <li>技術名</li>
+                        </ul>
+                        <!-- TODO: href を各作品のURLに変更。不要なリンクは削除 -->
+                        <p class="links">
+                            <a href="#works">作品を見る</a>
+                            <a href="https://github.com/iiyuki889">ソースコード</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="work">
+                    <div class="thumb" aria-hidden="true">画像 2</div>
+                    <div>
+                        <h3>作品名 2</h3>
+                        <p>何のために作ったのか、どんなことができるのかを書きます。</p>
+                        <ul class="tags" aria-label="使用技術">
+                            <li>技術名</li>
+                            <li>技術名</li>
+                        </ul>
+                        <p class="links">
+                            <a href="#works">作品を見る</a>
+                            <a href="https://github.com/iiyuki889">ソースコード</a>
+                        </p>
+                    </div>
+                </article>
+            </section>
+
+            <section id="skills">
+                <h2>スキル</h2>
+                <!-- TODO: 分類と技術名 -->
+                <dl class="rows">
+                    <div>
+                        <dt>言語</dt>
+                        <dd>言語名、言語名</dd>
+                    </div>
+                    <div>
+                        <dt>フレームワーク</dt>
+                        <dd>フレームワーク名、フレームワーク名</dd>
+                    </div>
+                    <div>
+                        <dt>ツール</dt>
+                        <dd>ツール名、ツール名</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <section id="career">
+                <h2>経歴</h2>
+                <!-- TODO: 新しい順に記入 -->
+                <dl class="rows">
+                    <div>
+                        <dt>20XX年〜現在</dt>
+                        <dd>所属や職種、担当した内容</dd>
+                    </div>
+                    <div>
+                        <dt>20XX年</dt>
+                        <dd>学校名・学部など</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <section id="contact">
+                <h2>連絡先</h2>
+                <!-- TODO: メールやSNSを追加。公開ページなので載せる情報に注意
+                     例: <li><a href="mailto:you@example.com">you@example.com</a></li> -->
+                <ul class="contact-list">
+                    <li><a href="https://github.com/iiyuki889">GitHub(iiyuki889)</a></li>
+                </ul>
+            </section>
+
+            <footer>
+                <p>&copy; iiyuki</p>
+            </footer>
+        </main>
+    </div>
 </body>
 
 </html>
